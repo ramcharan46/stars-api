@@ -1,4 +1,4 @@
-# Stars API
+# Stars API — PRO-C136
 
 A Flask server provides a list of stars at `/` and a name-based lookup at `/star?name=...`.
 
