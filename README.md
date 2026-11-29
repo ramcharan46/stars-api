@@ -17,3 +17,5 @@ python main.py
 
 - [data.py](data.py)
 - [main.py](main.py)
+
+The name lookup currently indexes each record with the query value as a key. Correct it to compare against the record’s name field before using `/star`.
